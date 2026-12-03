@@ -56,6 +56,8 @@ http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000638
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000652
 #EXTINF:-1,tvg-id="江西卫视4K" tvg-name="江西卫视4K" tvg-logo="https://epg.112114.xyz/logo/江西卫视4K.png" group-title="卫视",江西卫视4K
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000666
+#EXTINF:-1,tvg-id="辽宁卫视4K" tvg-name="辽宁卫视4K" tvg-logo="https://epg.112114.xyz/logo/辽宁卫视4K.png" group-title="卫视",辽宁卫视4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000664
 #EXTINF:-1,tvg-id="四川卫视4K" tvg-name="四川卫视4K" tvg-logo="https://epg.112114.xyz/logo/四川卫视4K.png" group-title="卫视",四川卫视4K
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000643
 #EXTINF:-1,tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="https://epg.112114.xyz/logo/安徽经济生活.png" group-title="安徽",安徽经济HD
