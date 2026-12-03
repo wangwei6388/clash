@@ -54,10 +54,16 @@ http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000636
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000638
 #EXTINF:-1,tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="https://epg.112114.xyz/logo/山东卫视4K.png" group-title="卫视",山东卫视4K
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000652
+#EXTINF:-1,tvg-id="天津卫视4K" tvg-name="天津卫视4K" tvg-logo="https://epg.112114.xyz/logo/天津卫视4K.png" group-title="卫视",天津卫视4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000667
 #EXTINF:-1,tvg-id="江西卫视4K" tvg-name="江西卫视4K" tvg-logo="https://epg.112114.xyz/logo/江西卫视4K.png" group-title="卫视",江西卫视4K
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000666
+#EXTINF:-1,tvg-id="重庆卫视4K" tvg-name="重庆卫视4K" tvg-logo="https://epg.112114.xyz/logo/重庆卫视4K.png" group-title="卫视",重庆卫视4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000665
 #EXTINF:-1,tvg-id="辽宁卫视4K" tvg-name="辽宁卫视4K" tvg-logo="https://epg.112114.xyz/logo/辽宁卫视4K.png" group-title="卫视",辽宁卫视4K
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000664
+#EXTINF:-1,tvg-id="贵州卫视4K" tvg-name="贵州卫视4K" tvg-logo="https://epg.112114.xyz/logo/贵州卫视4K.png" group-title="卫视",贵州卫视4K
+http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000663
 #EXTINF:-1,tvg-id="四川卫视4K" tvg-name="四川卫视4K" tvg-logo="https://epg.112114.xyz/logo/四川卫视4K.png" group-title="卫视",四川卫视4K
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000643
 #EXTINF:-1,tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="https://epg.112114.xyz/logo/安徽经济生活.png" group-title="安徽",安徽经济HD
