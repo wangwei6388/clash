@@ -42,18 +42,23 @@ http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000645
 http://10.255.127.103:6410/gitv_live/G_HUNAN-4K/index.m3u8?Playtype=1&gMac=&partnerCode=&m3u8_level=2
 #EXTINF:-1,tvg-id="北京卫视4K" tvg-name="北京卫视4K" tvg-logo="https://epg.112114.xyz/logo/北京卫视4K.png" group-title="卫视",北京卫视4K
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000633
+http://10.255.127.35:6060/gitv_live/G_BEIJING-4K/index.m3u8?Playtype=1&gMac=00&partnerCode=-&m3u8_level=2
 #EXTINF:-1,tvg-id="东方卫视4K" tvg-name="东方卫视4K" tvg-logo="https://epg.112114.xyz/logo/东方卫视4K.png" group-title="卫视",东方卫视4K
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000654
+http://10.255.127.103:6410/gitv_live/G_DONGFANG-4K/index.m3u8?Playtype=1&gMac=&partnerCode=&m3u8_level=2
 #EXTINF:-1,tvg-id="浙江卫视4K" tvg-name="浙江卫视4K" tvg-logo="https://epg.112114.xyz/logo/浙江卫视4K.png" group-title="卫视",浙江卫视4K
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000650
+http://10.255.127.103:6410/gitv_live/G_ZHEJIANG-4K/index.m3u8?Playtype=1&gMac=&partnerCode=&m3u8_level=2
 #EXTINF:-1,tvg-id="江苏卫视4K" tvg-name="江苏卫视4K" tvg-logo="https://epg.112114.xyz/logo/江苏卫视4K.png" group-title="卫视",江苏卫视4K
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000648
+http://10.255.127.103:6410/gitv_live/G_JIANGSU-4K/index.m3u8?Playtype=1&gMac=&partnerCode=&m3u8_level=2
 #EXTINF:-1,tvg-id="广东卫视4K" tvg-name="广东卫视4K" tvg-logo="https://epg.112114.xyz/logo/广东卫视4K.png" group-title="卫视",广东卫视4K
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000636
 #EXTINF:-1,tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="https://epg.112114.xyz/logo/深圳卫视4K.png" group-title="卫视",深圳卫视4K
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000638
 #EXTINF:-1,tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="https://epg.112114.xyz/logo/山东卫视4K.png" group-title="卫视",山东卫视4K
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000652
+http://10.255.127.103:6410/gitv_live/G_SHANDONG-4K/index.m3u8?Playtype=1&gMac=&partnerCode=&m3u8_level=2
 #EXTINF:-1,tvg-id="天津卫视4K" tvg-name="天津卫视4K" tvg-logo="https://epg.112114.xyz/logo/天津卫视4K.png" group-title="卫视",天津卫视4K
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000667
 #EXTINF:-1,tvg-id="江西卫视4K" tvg-name="江西卫视4K" tvg-logo="https://epg.112114.xyz/logo/江西卫视4K.png" group-title="卫视",江西卫视4K
@@ -66,6 +71,7 @@ http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000664
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000663
 #EXTINF:-1,tvg-id="四川卫视4K" tvg-name="四川卫视4K" tvg-logo="https://epg.112114.xyz/logo/四川卫视4K.png" group-title="卫视",四川卫视4K
 http://10.255.126.3:8006/AHBKLIVE/00000001000000050000000000000643
+http://10.255.127.103:6410/gitv_live/G_SICHUAN-4K/index.m3u8?Playtype=1&gMac=&partnerCode=&m3u8_level=2
 #EXTINF:-1,tvg-id="安徽经济生活" tvg-name="安徽经济生活" tvg-logo="https://epg.112114.xyz/logo/安徽经济生活.png" group-title="安徽",安徽经济HD
 http://10.255.126.3:8006/AHBKLIVE/11111100000000000000000000000005
 #EXTINF:-1,tvg-id="安徽影视" tvg-name="安徽影视" tvg-logo="https://epg.112114.xyz/logo/安徽影视.png" group-title="安徽",安徽影视HD
